@@ -296,7 +296,7 @@ export default function SimulateSection() {
               style={{ background: "var(--surface)", cursor: "default", color: "var(--text-2)", fontFamily: "Source Code Pro, monospace" }} />
           </label>
           <label>
-            <span style={{ whiteSpace: "nowrap" }}>R<sub>max</sub> (RU)</span>
+            <span style={{ whiteSpace: "nowrap" }}>R<sub>max</sub> (Response)</span>
             <input type="text" value={rmaxStr} onChange={(e) => setRmaxStr(e.target.value)}
               style={{ borderColor: rmax ? undefined : "var(--error)", fontFamily: "Source Code Pro, monospace" }} />
           </label>
@@ -318,7 +318,7 @@ export default function SimulateSection() {
           </label>
           {enableDrift && (
             <label>
-              Drift (RU/s)
+              Drift (Response/s)
               <input type="text" inputMode="decimal" value={driftStr}
                 onChange={(e) => setDriftStr(e.target.value)} style={{ width: 100 }} />
             </label>
@@ -330,7 +330,7 @@ export default function SimulateSection() {
           {enableNoise && (
             <>
               <label>
-                σ (RU)
+                σ (Response)
                 <input type="text" inputMode="decimal" value={noiseStr}
                   onChange={(e) => setNoiseStr(e.target.value)} style={{ width: 80 }} />
               </label>
@@ -449,7 +449,7 @@ export default function SimulateSection() {
               <th>Association <span className="unit">(s)</span></th>
               <th>Dissociation <span className="unit">(s)</span></th>
               <th>Timing <span className="unit">(s)</span></th>
-              <th>Plateau <span className="unit">(RU)</span></th>
+              <th>Plateau <span className="unit">(Response)</span></th>
               <th></th>
             </tr>
           </thead>
